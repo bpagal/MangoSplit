@@ -1,9 +1,11 @@
 package com.example.mangosplit
 
+import android.content.res.Resources
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -12,6 +14,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Card
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MaterialTheme.colorScheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarDefaults
 import androidx.compose.material3.NavigationBarItem
@@ -25,6 +29,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.toColorLong
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.keepScreenOn
@@ -116,9 +121,10 @@ fun AlbumScreen() {
     Text(text = "AlbumScreen")
 }
 
+
 @Composable
 fun SongsScreen() {
-    Text(text = "SongsScreen")
+    Text(text = "SongsScreen", modifier = Modifier  )
 }
 
 @Composable
@@ -158,5 +164,7 @@ fun NavigationBarExample(modifier: Modifier = Modifier) {
 @Preview(showBackground = true)
 @Composable
 fun MainPreview() {
-NavigationBarExample()
+    MangoSplitTheme() {
+         NavigationBarExample()
+    }
 }
